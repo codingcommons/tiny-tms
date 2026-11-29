@@ -74,7 +74,7 @@ importers:
         version: 9.39.5
       '@estruyf/github-actions-reporter':
         specifier: ^1.9.2
-        version: 1.14.0(@playwright/test@1.65.1)
+        version: 1.14.1(@playwright/test@1.65.1)
       '@playwright/test':
         specifier: ^1.48.2
         version: 1.65.1
@@ -722,8 +722,8 @@ packages:
     resolution: {integrity: sha512-43/qtrDUokr7LJqoF2c3+RInu/t4zfrpYdoSDfYyhg52rwLV6TnOvdG4fXm7IkSB3wErkcmJS9iEhjVtOSEjjA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@estruyf/github-actions-reporter@1.14.0':
-    resolution: {integrity: sha512-uHmdWAkEYmbotEJ0TojDnatizZ4tNn16TrfvjwiqGVfbT0YsNCqTMmUJmkdQhvZAJY89LiP4D/0m43Bydra4zg==}
+  '@estruyf/github-actions-reporter@1.14.1':
+    resolution: {integrity: sha512-WHCTqnAViRkEf3wsgS+uvvpwCkXo3ZMkwE7OMYcCt7QHBVHJ+ZcxLa/BGEbk4cZZibLlgR9rwMsMwqa/o6PyTQ==}
     peerDependencies:
       '@playwright/test': ^1.42.1
 
@@ -4683,7 +4683,7 @@ snapshots:
       '@eslint/core': 0.17.0
       levn: 0.4.1
 
-  '@estruyf/github-actions-reporter@1.14.0(@playwright/test@1.65.1)':
+  '@estruyf/github-actions-reporter@1.14.1(@playwright/test@1.65.1)':
     dependencies:
       '@actions/core': 3.0.1
       '@playwright/test': 1.65.1
